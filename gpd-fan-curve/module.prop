@@ -1,0 +1,6 @@
+id=gpd-fan-curve
+name=GPD XP Plus fan curve
+version=v0.2
+versionCode=2
+author=Azokul
+description=The fan follows the temperature. Tap Action for GPD's Performance mode. Numbers in /data/adb/gpd-fan-curve.conf

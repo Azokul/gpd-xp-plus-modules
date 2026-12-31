@@ -1,0 +1,6 @@
+id=gpd-emu-boost
+name=GPD XP Plus emulator CPU boost
+version=v0.5
+versionCode=5
+author=Azokul
+description=The big cores stay awake while a game runs in ARMSX3, and slow down when it gets too hot. Numbers in /data/adb/gpd-emu-boost.conf

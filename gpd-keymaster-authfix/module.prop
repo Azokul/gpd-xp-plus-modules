@@ -1,0 +1,6 @@
+id=gpd-keymaster-authfix
+name=GPD XP Plus screen-lock fix (keymaster)
+version=v0.1
+versionCode=1
+author=Azokul
+description=Makes a PIN, pattern or password work on Android 16. It removes a security check, read the README first. Remove the PIN before removing the module.
